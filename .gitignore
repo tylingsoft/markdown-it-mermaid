@@ -1,2 +1,18 @@
 node_modules/
 dist/
+
+# Lock files (keep yarn.lock, ignore others)
+package-lock.json
+bun.lock
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
